@@ -1,5 +1,7 @@
 # sdrlab — a small GPU-accelerated SDR signal-processing demo
 
+Project page: [vsntll.github.io/p/sdrlab](https://vsntll.github.io/p/sdrlab/)
+
 A compact software-defined-radio DSP demo in Python: **FFT spectral analysis**,
 **FIR/IIR filtering**, and a **full FM modulation/demodulation chain**, with the
 FFT and FIR stages **accelerated on the GPU with CuPy** (transparent NumPy
